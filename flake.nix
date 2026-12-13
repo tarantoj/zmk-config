@@ -38,7 +38,7 @@
         shield = "corne_%PART%";
         enableZmkStudio = true;
 
-        zephyrDepsHash = "sha256-gsqiTDJLAihVyBXVFlgXwqRmlREcFJctKpl4tEWmVlY=";
+        zephyrDepsHash = "sha256-d9ldLo5iIoWAgsMVGqMEcmimvvm5RlXEY68e1nD1Co8=";
 
         meta = {
           description = "ZMK firmware";
